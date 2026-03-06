@@ -1,566 +1,352 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy · With Love</title>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --charcoal-deep: #1E1C1A;
-      --charcoal: #2C2A28;
-      --rose: #C97B8A;
-      --linen: #F5F0EA;
-      --linen-soft: #FAF7F3;
-      --ink-light: #F0EDE8;
-      --ink-muted: #8A8380;
-      --ink-dark: #2C2A28;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — With Love</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --linen: #F5F0EA;
+            --linen-soft: #FAF7F3;
+            --rose: #C97B8A;
+            --rose-light: rgba(201, 123, 138, 0.12);
+            --charcoal: #2C2A28;
+            --ink-dark: #2C2A28;
+            --ink-muted: #8A8380;
+            --ink-light: #B8B3AE;
+        }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    html {
-      scroll-behavior: smooth;
-    }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background-color: var(--linen);
+            color: var(--ink-dark);
+            line-height: 1.7;
+            font-weight: 300;
+            -webkit-font-smoothing: antialiased;
+        }
 
-    body {
-      background-color: var(--linen);
-      color: var(--ink-dark);
-      font-family: 'Inter', sans-serif;
-      font-weight: 400;
-      line-height: 1.7;
-    }
+        .page-container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 60px 32px 100px;
+        }
 
-    /* HERO HEADER */
-    .hero {
-      background-color: var(--charcoal-deep);
-      padding: 80px 40px 60px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 56px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(201, 123, 138, 0.2);
+        }
 
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: var(--rose);
-    }
+        .header-eyebrow {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--rose);
+            margin-bottom: 16px;
+        }
 
-    .hero-eyebrow {
-      font-family: 'Inter', sans-serif;
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 2px;
-      color: var(--ink-muted);
-      text-transform: uppercase;
-      margin-bottom: 20px;
-    }
+        .header h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 42px;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--charcoal);
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
 
-    .hero h1 {
-      font-family: 'EB Garamond', Georgia, serif;
-      font-size: clamp(36px, 6vw, 56px);
-      font-weight: 500;
-      color: var(--ink-light);
-      line-height: 1.15;
-      margin-bottom: 8px;
-    }
+        .header-subtitle {
+            font-size: 15px;
+            color: var(--ink-muted);
+            font-weight: 300;
+        }
 
-    .hero h1 em {
-      font-style: italic;
-      color: var(--rose);
-    }
+        .header-date {
+            font-size: 12px;
+            color: var(--ink-light);
+            margin-top: 8px;
+            letter-spacing: 0.5px;
+        }
 
-    .hero-subtitle {
-      font-family: 'EB Garamond', Georgia, serif;
-      font-style: italic;
-      font-size: 18px;
-      color: var(--ink-muted);
-      margin-top: 16px;
-    }
+        /* Promise card */
+        .promise-card {
+            background: var(--linen-soft);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 48px;
+            border: 1px solid rgba(201, 123, 138, 0.15);
+        }
 
-    .hero-divider {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      margin: 28px auto 0;
-    }
+        .promise-card h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            font-style: italic;
+            color: var(--charcoal);
+            margin-bottom: 16px;
+        }
 
-    .hero-divider::before,
-    .hero-divider::after {
-      content: '';
-      display: block;
-      width: 60px;
-      height: 1px;
-      background: rgba(201, 123, 138, 0.3);
-    }
+        .promise-card p {
+            font-size: 15px;
+            color: var(--ink-dark);
+            margin-bottom: 12px;
+        }
 
-    .hero-divider-dot {
-      width: 5px;
-      height: 5px;
-      background: var(--rose);
-      transform: rotate(45deg);
-    }
+        .promise-card p:last-child {
+            margin-bottom: 0;
+        }
 
-    /* PROMISE STRIP */
-    .promise-strip {
-      background-color: var(--charcoal);
-      padding: 28px 40px;
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 32px;
-    }
+        .promise-list {
+            list-style: none;
+            padding: 0;
+            margin: 16px 0;
+        }
 
-    .promise-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 12px;
-      font-weight: 500;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      color: var(--ink-muted);
-    }
+        .promise-list li {
+            font-size: 15px;
+            color: var(--ink-dark);
+            padding: 8px 0;
+            padding-left: 28px;
+            position: relative;
+        }
 
-    .promise-item span {
-      color: var(--rose);
-      font-size: 14px;
-    }
+        .promise-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--rose);
+            font-weight: 500;
+        }
 
-    /* MAIN CONTENT */
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 64px 32px 80px;
-    }
+        /* Sections */
+        .section {
+            margin-bottom: 40px;
+        }
 
-    /* SECTION */
-    .section {
-      margin-bottom: 56px;
-    }
+        .section h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 26px;
+            font-weight: 400;
+            font-style: italic;
+            color: var(--charcoal);
+            margin-bottom: 16px;
+        }
 
-    .section-label {
-      font-family: 'Inter', sans-serif;
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      color: var(--rose);
-      margin-bottom: 12px;
-    }
+        .section h3 {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: var(--rose);
+            margin-bottom: 12px;
+            margin-top: 28px;
+        }
 
-    .section h2 {
-      font-family: 'EB Garamond', Georgia, serif;
-      font-size: 26px;
-      font-weight: 500;
-      color: var(--charcoal);
-      margin-bottom: 20px;
-      line-height: 1.3;
-    }
+        .section p {
+            font-size: 15px;
+            color: var(--ink-dark);
+            margin-bottom: 14px;
+            font-weight: 300;
+        }
 
-    .section p {
-      font-size: 15px;
-      color: #4A4846;
-      line-height: 1.8;
-      margin-bottom: 14px;
-    }
+        .section strong {
+            font-weight: 500;
+            color: var(--charcoal);
+        }
 
-    .section p:last-child {
-      margin-bottom: 0;
-    }
+        /* iCloud section highlight */
+        .icloud-card {
+            background: var(--linen-soft);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 20px 0;
+            border-left: 3px solid var(--rose);
+        }
 
-    /* CARD */
-    .card {
-      background: var(--linen-soft);
-      border: 1px solid rgba(44, 42, 40, 0.08);
-      border-radius: 16px;
-      padding: 28px 32px;
-      margin-bottom: 16px;
-    }
+        .icloud-card p {
+            margin-bottom: 10px;
+        }
 
-    .card-title {
-      font-family: 'EB Garamond', Georgia, serif;
-      font-size: 17px;
-      font-weight: 600;
-      color: var(--charcoal);
-      margin-bottom: 8px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+        .icloud-card p:last-child {
+            margin-bottom: 0;
+        }
 
-    .card-title .dot {
-      width: 6px;
-      height: 6px;
-      background: var(--rose);
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
+        /* Divider */
+        .divider {
+            height: 1px;
+            background: rgba(201, 123, 138, 0.2);
+            margin: 48px 0;
+        }
 
-    .card p {
-      font-size: 14px;
-      color: var(--ink-muted);
-      line-height: 1.7;
-    }
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(201, 123, 138, 0.2);
+        }
 
-    /* HIGHLIGHT BOX */
-    .highlight {
-      background: var(--charcoal-deep);
-      border-radius: 16px;
-      padding: 32px;
-      margin: 32px 0;
-      text-align: center;
-    }
+        .footer-brand {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-style: italic;
+            color: var(--charcoal);
+            margin-bottom: 6px;
+        }
 
-    .highlight p {
-      font-family: 'EB Garamond', Georgia, serif;
-      font-style: italic;
-      font-size: 20px;
-      color: var(--ink-light);
-      line-height: 1.6;
-      margin: 0;
-    }
+        .footer-tagline {
+            font-size: 13px;
+            color: var(--ink-muted);
+            font-weight: 300;
+            letter-spacing: 0.3px;
+        }
 
-    .highlight p em {
-      color: var(--rose);
-      font-style: normal;
-    }
+        .footer-rose {
+            font-size: 24px;
+            margin-top: 20px;
+            opacity: 0.6;
+        }
 
-    /* LIST */
-    .policy-list {
-      list-style: none;
-      margin: 16px 0;
-    }
+        /* Responsive */
+        @media (max-width: 600px) {
+            .page-container {
+                padding: 40px 20px 80px;
+            }
 
-    .policy-list li {
-      font-size: 15px;
-      color: #4A4846;
-      line-height: 1.7;
-      padding: 8px 0 8px 24px;
-      position: relative;
-      border-bottom: 1px solid rgba(44, 42, 40, 0.06);
-    }
+            .header h1 {
+                font-size: 34px;
+            }
 
-    .policy-list li:last-child {
-      border-bottom: none;
-    }
+            .section h2 {
+                font-size: 22px;
+            }
 
-    .policy-list li::before {
-      content: '✓';
-      position: absolute;
-      left: 0;
-      color: var(--rose);
-      font-size: 13px;
-      font-weight: 600;
-      top: 9px;
-    }
-
-    .policy-list.no-collect li::before {
-      content: '✗';
-      color: var(--ink-muted);
-    }
-
-    /* DIVIDER */
-    .section-divider {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      margin: 48px 0;
-    }
-
-    .section-divider::before,
-    .section-divider::after {
-      content: '';
-      flex: 1;
-      height: 1px;
-      background: rgba(44, 42, 40, 0.1);
-    }
-
-    .section-divider-inner {
-      width: 6px;
-      height: 6px;
-      background: var(--rose);
-      transform: rotate(45deg);
-      opacity: 0.5;
-    }
-
-    /* SUMMARY TABLE */
-    .summary-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 20px;
-    }
-
-    .summary-table tr {
-      border-bottom: 1px solid rgba(44, 42, 40, 0.08);
-    }
-
-    .summary-table tr:last-child {
-      border-bottom: none;
-    }
-
-    .summary-table td {
-      padding: 14px 16px;
-      font-size: 14px;
-      vertical-align: top;
-    }
-
-    .summary-table td:first-child {
-      font-weight: 500;
-      color: var(--charcoal);
-      width: 40%;
-      font-family: 'EB Garamond', Georgia, serif;
-      font-size: 16px;
-    }
-
-    .summary-table td:last-child {
-      color: var(--ink-muted);
-    }
-
-    /* FOOTER */
-    footer {
-      background: var(--charcoal-deep);
-      padding: 48px 40px;
-      text-align: center;
-    }
-
-    .footer-heart {
-      font-size: 24px;
-      margin-bottom: 16px;
-      display: block;
-    }
-
-    footer p {
-      font-family: 'EB Garamond', Georgia, serif;
-      font-style: italic;
-      font-size: 16px;
-      color: var(--ink-muted);
-      margin-bottom: 8px;
-    }
-
-    footer a {
-      color: var(--rose);
-      text-decoration: none;
-      font-size: 14px;
-      font-family: 'Inter', sans-serif;
-    }
-
-    footer a:hover {
-      text-decoration: underline;
-    }
-
-    .footer-copy {
-      font-family: 'Inter', sans-serif !important;
-      font-style: normal !important;
-      font-size: 12px !important;
-      color: rgba(138, 131, 128, 0.5) !important;
-      margin-top: 24px !important;
-      letter-spacing: 0.5px;
-    }
-
-    @media (max-width: 600px) {
-      .hero { padding: 60px 24px 48px; }
-      .promise-strip { padding: 20px 24px; gap: 20px; }
-      .container { padding: 48px 20px 64px; }
-      .card { padding: 20px; }
-      .highlight { padding: 24px 20px; }
-    }
-  </style>
+            .promise-card {
+                padding: 24px;
+            }
+        }
+    </style>
 </head>
 <body>
+    <div class="page-container">
 
-  <!-- HERO -->
-  <header class="hero">
-    <p class="hero-eyebrow">With Love · Choose A Life You Love</p>
-    <h1>Your privacy is<br><em>the product.</em></h1>
-    <p class="hero-subtitle">Not a feature. Not a promise. The whole point.</p>
-    <div class="hero-divider"><div class="hero-divider-dot"></div></div>
-  </header>
+        <!-- Header -->
+        <div class="header">
+            <div class="header-eyebrow">With Love</div>
+            <h1>Privacy Policy</h1>
+            <div class="header-subtitle">Your data is yours. Always.</div>
+            <div class="header-date">Last updated: 6 March 2026</div>
+        </div>
 
-  <!-- PROMISE STRIP -->
-  <div class="promise-strip">
-    <div class="promise-item"><span>✗</span> No Data Collected</div>
-    <div class="promise-item"><span>✗</span> No Cloud Servers</div>
-    <div class="promise-item"><span>✗</span> No Analytics</div>
-    <div class="promise-item"><span>✗</span> No Ads. Ever.</div>
-    <div class="promise-item"><span>✗</span> No Third Parties</div>
-  </div>
+        <!-- Promise -->
+        <div class="promise-card">
+            <h2>Our Promise</h2>
+            <p>With Love was built on a simple belief: your family's information belongs to you and no one else. Every design decision reflects this.</p>
+            <ul class="promise-list">
+                <li>We have no servers. We cannot see your data.</li>
+                <li>We collect nothing. No analytics, no tracking, no ads.</li>
+                <li>Your data lives on your device and in your private iCloud account.</li>
+                <li>Even Apple cannot read your iCloud data — it is end-to-end encrypted.</li>
+                <li>We will never sell, share, or monetise your information.</li>
+            </ul>
+        </div>
 
-  <!-- CONTENT -->
-  <main class="container">
+        <!-- What We Collect -->
+        <div class="section">
+            <h2>What We Collect</h2>
+            <p><strong>Nothing.</strong></p>
+            <p>With Love does not collect any personal data. We do not use analytics services, crash reporting tools, advertising frameworks, or any third-party SDKs that gather information about you.</p>
+            <p>Everything you create in the app — your routines, records, calendar events, tasks, documents, and photos — stays entirely within your control.</p>
+        </div>
 
-    <!-- LAST UPDATED -->
-    <div class="section">
-      <p style="font-size:13px; color: var(--ink-muted); margin-bottom: 0;">Last updated: March 2026 &nbsp;·&nbsp; Applies to: With Love iOS app</p>
+        <!-- Where Your Data Lives -->
+        <div class="section">
+            <h2>Where Your Data Lives</h2>
+
+            <h3>On Your Device</h3>
+            <p>All data is stored locally on your iPhone or iPad using Apple's CoreData framework with <strong>FileProtection.complete</strong> encryption. This means your data is fully encrypted whenever your device is locked. No one can access it without your PIN or biometric authentication.</p>
+
+            <h3>In Your Private iCloud</h3>
+            <div class="icloud-card">
+                <p>With Love uses Apple's <strong>CloudKit</strong> to securely back up your data to your personal iCloud account. This provides:</p>
+                <p><strong>Automatic backup</strong> — your records are safely stored in case your device is lost, stolen, or replaced.</p>
+                <p><strong>Device sync</strong> — access your data across your own iPhone and iPad.</p>
+                <p><strong>Restore on reinstall</strong> — if you delete and reinstall the app, your data comes back.</p>
+                <p>This backup is stored in Apple's <strong>end-to-end encrypted private database</strong>. We have no servers, no access, and no ability to read your data. Apple cannot read it either. It is your data, in your iCloud, protected by your Apple ID.</p>
+            </div>
+            <p>iCloud sync requires an active iCloud account with available storage. If you are not signed in to iCloud, your data remains on your device only.</p>
+        </div>
+
+        <!-- Security -->
+        <div class="section">
+            <h2>How We Protect Your Data</h2>
+            <p>Security is built into every layer of With Love:</p>
+            <p><strong>PIN protection</strong> — your PIN is hashed using PBKDF2 with a unique salt and 100,000 iterations, then stored in the iOS Keychain. We never store your PIN in plain text. Your PIN never leaves your device and never syncs to iCloud.</p>
+            <p><strong>Biometric authentication</strong> — Face ID and Touch ID are supported through Apple's LocalAuthentication framework.</p>
+            <p><strong>Encryption at rest</strong> — all local data is encrypted with FileProtection.complete. Data is inaccessible when your device is locked.</p>
+            <p><strong>Safe Mode</strong> — a built-in privacy feature that allows you to hide sensitive content from view, protected by a separate PIN.</p>
+            <p><strong>Auto-lock</strong> — the app locks automatically when it moves to the background.</p>
+        </div>
+
+        <!-- Third Parties -->
+        <div class="section">
+            <h2>Third-Party Services</h2>
+            <p>With Love does not use any third-party analytics, advertising, or tracking services. The only external services used are:</p>
+            <p><strong>Apple iCloud (CloudKit)</strong> — for encrypted backup and sync to your own private iCloud account. Governed by <a href="https://www.apple.com/legal/privacy/" style="color: var(--rose); text-decoration: none;">Apple's Privacy Policy</a>.</p>
+            <p><strong>Open Food Facts</strong> — if you use the barcode scanner feature, product information is retrieved from the Open Food Facts database. No personal data is sent. Governed by <a href="https://world.openfoodfacts.org/terms-of-use" style="color: var(--rose); text-decoration: none;">Open Food Facts Terms</a>.</p>
+        </div>
+
+        <!-- Your Rights -->
+        <div class="section">
+            <h2>Your Rights</h2>
+            <p>Since we collect no data, there is nothing for us to delete, export, or share. You have complete control:</p>
+            <p><strong>Delete your data</strong> — remove any record, document, or profile at any time within the app. Deleting the app removes all local data. To remove iCloud data, manage your iCloud storage through your device settings.</p>
+            <p><strong>Export your data</strong> — the app includes a built-in summary and sharing feature so you can export your records whenever you choose.</p>
+        </div>
+
+        <!-- PIN Recovery -->
+        <div class="section">
+            <h2>PIN Recovery</h2>
+            <p>Your PIN is stored securely in the iOS Keychain on your device only. It is never synced to iCloud. If you forget your PIN, you can delete and reinstall the app — your data will restore from iCloud, and you will be asked to create a new PIN.</p>
+        </div>
+
+        <!-- Changes -->
+        <div class="section">
+            <h2>Changes to This Policy</h2>
+            <p>If we make changes to this privacy policy, we will update this page with the new date. Our commitment to collecting no data and respecting your privacy will not change.</p>
+        </div>
+
+        <!-- Contact -->
+        <div class="section">
+            <h2>Contact</h2>
+            <p>If you have questions about this privacy policy or how With Love handles your data, please contact:</p>
+            <p><strong>Nina Barker</strong><br>
+            choosealifeyoulove@icloud.com</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer-brand">With Love</div>
+            <div class="footer-tagline">Choose A Life You Love</div>
+            <div class="footer-tagline" style="margin-top: 4px;">© 2026 Nina Barker. All rights reserved.</div>
+            <div class="footer-rose">❤️</div>
+        </div>
+
     </div>
-
-    <!-- THE SHORT VERSION -->
-    <div class="highlight">
-      <p>Everything you put into With Love<br>stays on <em>your device.</em><br>We cannot see it. We do not want to.</p>
-    </div>
-
-    <div class="section-divider"><div class="section-divider-inner"></div></div>
-
-    <!-- WHAT WE COLLECT -->
-    <div class="section">
-      <p class="section-label">Data Collection</p>
-      <h2>What we collect</h2>
-      <p>With Love collects nothing from you. No account is created. No information is sent to us or anyone else. Everything you enter — your name, your routines, your records, your calendar, your tasks, your documents — lives only on your device.</p>
-
-      <div class="card">
-        <div class="card-title"><div class="dot"></div> Your name</div>
-        <p>Entered during onboarding. Stored only on your device. Used only to greet you inside the app. Never transmitted anywhere.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-title"><div class="dot"></div> Your content</div>
-        <p>All routines, steps, tasks, calendar events, archive records, documents, and projects are stored locally in encrypted CoreData on your device only.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-title"><div class="dot"></div> Your photos</div>
-        <p>Photos you add to routines, steps, tasks, or archive records are stored on your device only. They never leave it.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-title"><div class="dot"></div> Your PIN</div>
-        <p>Your PIN is hashed using PBKDF2 with a unique salt (100,000 iterations) and stored in iOS Keychain on your device only. We never see it, store it, or transmit it.</p>
-      </div>
-    </div>
-
-    <div class="section-divider"><div class="section-divider-inner"></div></div>
-
-    <!-- SECURITY -->
-    <div class="section">
-      <p class="section-label">Security</p>
-      <h2>How your data is protected</h2>
-      <p>With Love uses Apple's highest level of on-device encryption. Your data is encrypted whenever your device is locked.</p>
-
-      <ul class="policy-list">
-        <li>All data encrypted with iOS FileProtection.complete — data is inaccessible when device is locked</li>
-        <li>PIN hashed with PBKDF2 + unique salt, stored in iOS Keychain with ThisDeviceOnly flag — never syncs to iCloud</li>
-        <li>Face ID and Touch ID supported for convenient secure access</li>
-        <li>Auto-lock after inactivity (configurable in Settings)</li>
-        <li>Lockout after 5 failed PIN attempts</li>
-        <li>Safe Mode to hide sensitive content if someone picks up your device</li>
-      </ul>
-    </div>
-
-    <div class="section-divider"><div class="section-divider-inner"></div></div>
-
-    <!-- THIRD PARTY -->
-    <div class="section">
-      <p class="section-label">Third-Party Services</p>
-      <h2>The only external connection</h2>
-      <p>With Love operates entirely offline with one single exception: the barcode scanner feature.</p>
-
-      <div class="card">
-        <div class="card-title"><div class="dot"></div> Open Food Facts (barcode scanning only)</div>
-        <p>When you scan a food barcode in a step, the app sends the barcode number to the Open Food Facts public API to retrieve nutritional information. This is the only data that ever leaves your device, and only when you actively use the barcode scanner. Open Food Facts is a non-profit, open-source food database. No personal information is transmitted — only the barcode number. Open Food Facts privacy policy: <a href="https://world.openfoodfacts.org/privacy" target="_blank" style="color: var(--rose);">world.openfoodfacts.org/privacy</a></p>
-      </div>
-
-      <p style="margin-top: 20px;">We do not use:</p>
-      <ul class="policy-list no-collect">
-        <li>Analytics (Google Analytics, Firebase, Mixpanel, or any other)</li>
-        <li>Advertising networks of any kind</li>
-        <li>Crash reporting services</li>
-        <li>Social media integrations</li>
-        <li>Cloud storage or sync services</li>
-        <li>Tracking or profiling of any kind</li>
-      </ul>
-    </div>
-
-    <div class="section-divider"><div class="section-divider-inner"></div></div>
-
-    <!-- YOUTUBE -->
-    <div class="section">
-      <p class="section-label">YouTube</p>
-      <h2>Video links in steps</h2>
-      <p>Steps in your routines can include YouTube video links. When you watch a video, it plays through YouTube's embedded player. YouTube's own privacy policy applies during playback. With Love does not store or transmit any data related to video playback. No YouTube data is collected by us.</p>
-    </div>
-
-    <div class="section-divider"><div class="section-divider-inner"></div></div>
-
-    <!-- YOUR RIGHTS -->
-    <div class="section">
-      <p class="section-label">Your Rights</p>
-      <h2>You are in complete control</h2>
-      <p>Because all your data lives only on your device, you have complete and total control over it at all times.</p>
-      <ul class="policy-list">
-        <li>All your data is accessible directly within the app — it is always yours</li>
-        <li>Delete the app and all data is permanently removed from your device</li>
-        <li>Use the Delete Account option in Settings to wipe all data and reset the app</li>
-        <li>Since we hold no data on servers, there is nothing to request from us and nothing for us to delete on our end</li>
-      </ul>
-    </div>
-
-    <div class="section-divider"><div class="section-divider-inner"></div></div>
-
-    <!-- CHANGES -->
-    <div class="section">
-      <p class="section-label">Updates</p>
-      <h2>Changes to this policy</h2>
-      <p>If we update this privacy policy we will update the date at the top of this page. For significant changes we will display a notice inside the app. This policy will always be available at this URL.</p>
-    </div>
-
-    <div class="section-divider"><div class="section-divider-inner"></div></div>
-
-    <!-- SUMMARY -->
-    <div class="section">
-      <p class="section-label">Summary</p>
-      <h2>The whole truth, briefly</h2>
-      <table class="summary-table">
-        <tr>
-          <td>What we collect</td>
-          <td>Nothing. Your name stays on your device.</td>
-        </tr>
-        <tr>
-          <td>What we store</td>
-          <td>Everything stays on your device, encrypted.</td>
-        </tr>
-        <tr>
-          <td>What we share</td>
-          <td>Nothing. Ever. With anyone.</td>
-        </tr>
-        <tr>
-          <td>External connections</td>
-          <td>Only Open Food Facts, only when you scan a barcode.</td>
-        </tr>
-        <tr>
-          <td>Your control</td>
-          <td>Delete the app = delete everything. Complete.</td>
-        </tr>
-        <tr>
-          <td>Who made this</td>
-          <td>A woman who genuinely believes your life is your own.</td>
-        </tr>
-      </table>
-    </div>
-
-    <!-- CONTACT -->
-    <div class="section">
-      <p class="section-label">Contact</p>
-      <h2>Questions?</h2>
-      <p>If you have any questions about this privacy policy or how With Love handles your data, please get in touch.</p>
-      <p><a href="mailto:choosealifeyoulove@icloud.com" style="color: var(--rose); font-weight: 500;">choosealifeyoulove@icloud.com</a></p>
-    </div>
-
-  </main>
-
-  <!-- FOOTER -->
-  <footer>
-    <span class="footer-heart">❤️</span>
-    <p>Choose A Life you Love.</p>
-    <a href="mailto:choosealifeyoulove@icloud.com">choosealifeyoulove@icloud.com</a>
-    <p class="footer-copy">© 2026 Nina Montgomery · With Love · Choose A Life You Love · All rights reserved</p>
-  </footer>
-
 </body>
 </html>
