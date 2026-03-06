@@ -314,7 +314,6 @@
             <h2>Your Rights</h2>
             <p>Since we collect no data, there is nothing for us to delete, export, or share. You have complete control:</p>
             <p><strong>Delete your data</strong> — remove any record, document, or profile at any time within the app. Deleting the app removes all local data. To remove iCloud data, manage your iCloud storage through your device settings.</p>
-            <p><strong>Export your data</strong> — the app includes a built-in summary and sharing feature so you can export your records whenever you choose.</p>
         </div>
 
         <!-- PIN Recovery -->
@@ -333,7 +332,7 @@
         <div class="section">
             <h2>Contact</h2>
             <p>If you have questions about this privacy policy or how With Love handles your data, please contact:</p>
-            <p><strong>Nina Barker</strong><br>
+            <p><strong>Nina Montgomery Barker</strong><br>
             choosealifeyoulove@icloud.com</p>
         </div>
 
@@ -343,7 +342,7 @@
         <div class="footer">
             <div class="footer-brand">With Love</div>
             <div class="footer-tagline">Choose A Life You Love</div>
-            <div class="footer-tagline" style="margin-top: 4px;">© 2026 Nina Barker. All rights reserved.</div>
+            <div class="footer-tagline" style="margin-top: 4px;">© 2026 Nina Montgomery Barker. All rights reserved.</div>
             <div class="footer-rose">❤️</div>
         </div>
 
